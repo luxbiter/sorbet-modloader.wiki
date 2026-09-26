@@ -23,4 +23,4 @@ Sorbet은 2004 KartRider Demo를 오프라인에서 모딩하기 위한 Windows 
 - **유력**: 데이터 형식과 로더 경로가 맞지만 실제 게임 플레이 시험이 끝나지 않은 동작
 - **미구현/미확인**: 지금 제공된 도구로 만들 수 없거나 결과를 확인하지 못한 동작
 
-Wiki의 예제는 구조를 설명하기 위한 manifest입니다. payload 파일은 사용자가 직접 만들고, 권리를 가진 자산만 사용해야 합니다.Welcome to the sorbet-modloader wiki!
+Wiki의 예제는 구조를 설명하기 위한 manifest입니다. `payload/...` 파일은 사용자가 직접 만들고, 권리를 가진 자산만 사용해야 합니다.
